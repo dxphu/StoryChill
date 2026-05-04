@@ -17,9 +17,9 @@ export default function App() {
           <main className="flex-1 overflow-auto bg-[#F0F2F4]">
             <Routes>
               <Route path="/" element={<Home />} />
+              <Route path="/admin" element={<Admin />} />
               <Route path="/:storySlug" element={<StoryDetail />} />
               <Route path="/:storySlug/:chapterNumber" element={<ReadingPage />} />
-              <Route path="/admin" element={<Admin />} />
             </Routes>
           </main>
         </div>
